@@ -15,7 +15,17 @@ def islem_uygula(kare):
     return cv2.addWeighted(kare, 0.85, renkli_kenar, 0.9, 0)
 
 
-def kaydet(kaynak=0, sure_sn=10, cikti="ciktilar/islenmis_video.mp4"):  #kayit fonksiyonu, islenmis_video2.mp4 gibi otomatik devam etmesi için for ddöngüsü kullanılabilir
+def kaydet(kaynak=0, sure_sn=10, cikti="ciktilar/islenmis_video"):        #Kayıt fonksiyonu
+    dosya_adi, uzanti = os.path.splitext(cikti)
+    if uzanti.lower() != ".mp4":
+        dosya_adi = cikti
+
+    i = 1
+    cikti = f"{dosya_adi}_{i}.mp4"
+    while os.path.exists(cikti):
+        i += 1
+        cikti = f"{dosya_adi}_{i}.mp4"
+
     kap = cv2.VideoCapture(kaynak)
     if not kap.isOpened():
         print("[!] Kaynak açılamadı, video dosyası deneniyor...")

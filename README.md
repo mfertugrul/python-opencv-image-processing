@@ -27,8 +27,3 @@ Bu depoda OpenCV ve NumPy kullanılarak görüntü işleme konuları örneklerle
 - **[21. Ders — YOLOv8 ile Trafik Tespiti](./Goruntu_Isleme_Dersleri/_21_Ders.py):** YOLOv8 kullanarak görüntü, video veya kamera akışında trafikle ilgili nesneleri tespit eder. Güven eşiğini ayarlama ve `yolov8n.pt` ile `yolov8s.pt` modellerini karşılaştırma örnekleri içerir.
 - **[22. Ders — Gerçek Zamanlı Yol Güvenliği Analizi](./Goruntu_Isleme_Dersleri/_22_Ders.py):** YOLOv8 ve ByteTrack ile araçları tespit edip takip eder; şerit bölgelerine göre araç sayılarını ve trafik yoğunluğunu analiz eder. Analiz özetini JSON dosyasına kaydeder.
 
-## Notlar
-
-- 17. Ders'teki nesne tespiti derin öğrenme modeli kullanmaz; eşikleme, morfoloji ve kontur yöntemlerine dayanır.
-- 18. Ders'teki plaka bulma, plaka olabilecek bölgeleri tahmin eder; plaka karakterlerini OCR ile okumaz. Anonimleştirme amacıyla kullanıldığında tespitleri kontrol etmek gerekir.
-- 20. Ders'te gösterilen yön komutları, hız ve mesafe değerleri örnek karar destek çıktılarıdır; gerçek kullanım için kamera ve sahneye göre kalibrasyon gerekir.
